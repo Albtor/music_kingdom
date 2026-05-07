@@ -42,87 +42,6 @@
     { "name": "Bellyache", "artist": "¿" },
     { "name": "Love is in the air", "artist": "John paul jones" }
   ],
-  "Gringo Stars": [
-    {
-      "name": "Sweet Home Chicago",
-      "artist": "The Blues Brothers"
-    },
-    {
-      "name": "Don't let me down",
-      "artist": "The Beatles"
-    },
-    {
-      "name": "Cocaine",
-      "artist": "JJ Cale"
-    },
-    {
-      "name": "Have You Ever Seen The Rain",
-      "artist": "Credence Clearwater Revival"
-    },
-    {
-      "name": "The Weight",
-      "artist": "The Band"
-    },
-    {
-      "name": "Give me one reason",
-      "artist": "Tracy Chapman"
-    },
-    {
-      "name": "Tennesse Whiskey",
-      "artist": "Chris Stapleton"
-    },
-    {
-      "name": "I'm a Believer",
-      "artist": "Sonny & Cher"
-    },
-    {
-      "name": "Satisfaction",
-      "artist": "The Rolling Stones"
-    },
-    {
-      "name": "Born to Be Wild",
-      "artist": "Steppenwolf"
-    },
-    {
-      "name": "Heroes",
-      "artist": "David Bowie"
-    },
-    {
-      "name": "Riders on The Storm",
-      "artist": "The Doors"
-    },
-    {
-      "name": "For What it's worth",
-      "artist": "Buffalo Springfield"
-    },
-    {
-      "name": "Get Back",
-      "artist": "The Beatles"
-    },
-    {
-      "name": "Bitter Sweet Symphonie",
-      "artist": "The Verve"
-    },
-    {
-      "name": "Creep",
-      "artist": "Radiohead"
-    },
-    {
-      "name": "I shot the Sheriff",
-      "artist": "Bob Marley"
-    },
-    {
-      "name": "I saw her standing there",
-      "artist": "The Beatles"
-    },
-    {
-      "name": "Come Together",
-      "artist": "The Beatles"
-    },{
-      "name": "Tu me l'avais dit",
-      "artist": "Rapha Broken Strings"
-    }
-  ],
   "Piano": [
     { "name": "Bohemian Rhapsody", "artist": "Queen" },
     { "name": "Let it be", "artist": "Beatles" },
@@ -271,7 +190,7 @@
       "artist": "Joao Gilberto"
     }
   ],
-  "Own": [
+  "Own Music": [
     {
       "name": "Something about you",
       "artist": "Own"
@@ -420,7 +339,8 @@
     { "name": "Autumn Leaves", "artist": "Jazz" },
     { "name": "Strawberry fields", "artist": "The Beatles" },
     { "name": "Amelie Theme", "artist": "Amelie" },
-    { "name": "Blues Rolling R", "artist": "Technique" }
+    { "name": "Blues Rolling R", "artist": "Technique" },
+    { "name": "Cambalache", "artist": "Gardel" }
   ],
   "La Guiri": [
     { "name": "Happy Birthday", "artist": "Popular" },
@@ -450,7 +370,7 @@
     { "name": "Last Christmas", "artist": "Wham" },
     { "name": "Christmas Song", "artist": "Nat King Cole" },
     { "name": "We wish you a merry Christmas", "artist": "Traditional" },
-    { "name": "Dear Santa", "artist": "Own Songs" },
+    { "name": "Dear Santa", "artist": "Alberto Tor" },
     { "name": "Driving home for Christmas", "artist": "Chris Rea" },
     { "name": "Santa Claus Is Coming to town", "artist": "Traditional" },
     { "name": "Let it snow", "artist": "Traditional" },

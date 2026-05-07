@@ -1,0 +1,119 @@
+MUSIC KINGDOM APP
+
+Objetivo: Ser la main app de los músicos
+
+START
+- Organizar ideas
+- Figma diseñar ventanas
+- Lista
+- Cancion
+- Nombre: Music Kingdom, MusicOS, Musicalia, Musicworld, Music Garden, Music Net, Music Tree, Music
+
+-VIEWS
+1- MAIN
+2- Login
+3- Songlists: showlist names, add songs, create songlistts
+4- Songlist: name+artists, edit, delete, album, lyrics, chords, link to chords/tabs, notes, what
+5- Song: songname, artist, album, lyrics, chords, link to chords, tabs
+6 - Random Song
+7 - Connect songlists
+6- Profile
+7- Locations: photo
+8 Musitinder
+
+ERRORS
+-
+
+UI/UX
+-
+
+FUNCTIONALITIES
+
+Starting Basic
+-Create Lists. In song lists: Search by artist, songname, decade, style
+-Add Songs to Lists
+-Edit Lists
+-Edit Songs
+-Random song. Random song: in menu, inside songlist
+-Search songs in database (Spotify)
+
+DATABASE
+API calls to Spotify. Multiple keys?
+API to Discogs
+Where to store databases? internal file, json, or database in php?
+connect users lists. Api call to a server that returns both
+Dinamically show lists depending on a database of lists
+
+LATER ON:
+- Songs: specify what you know: bass, voice, guitar. Save lyrics, save chords
+- Connect with another person and see which songs you have in common
+- QR Dar propinas problem. Bizum
+- Request song to an artist or group of musicians in an event. People can ask for songs
+- Jam Session Fair. Jam sessions assign people to songs and instruments
+- Crypto currency blockchain: BitNotes. Play/share music and listen to music. Get rewards. Bitnotes in Binance/coinbase/kraken
+- Buy sheet music
+- Evaluate chords by consensus. Chordtruth Chordgrial
+- Save lyrics only, chords only, both
+- Interpretations of songs: Like songfacts.
+- Opinions saved for the author
+- Practice rhythm / ear / scales
+- Routines block screen. Evaluate
+- Creator: save maquetas. Promote maquetas Daily. How to create culture in a pool of millions to select only a few, and the real good?
+- World, countries, languages, style,
+- How to save so many songs? Layer in soundcloud, Bandcamp, youtube
+- Using the url you can vote, comment... like
+- Free use: extra payments
+- Musician profiles: shared interests, find musicians nearby, gigs, practice, styles, combos, teachers. Follow profiles, new concerts,
+- New Artists/Musicians app? Like instagram but just for artist, where they can share stories,photos (1xday) Closed window to meet
+- Poder ver perfil de artista donde ha tocado, origen
+- Bands I've been in a
+- Seekbar for sections
+- Follow locals: events, open mics, jams nearby
+- Locations: Spots to play: street and locals with map integrated?
+- Record soundbites in the app
+- Save locations for good spots:  gigs and busking
+- Profiles for locations
+- mood lists?
+-Ver cuantas veces se ha tocado en un sitio, informar que se va a tocar
+-CALENDAR:"Save concert dates,busking dates,rehearsal dates,Auditions,concerts festivals"
+-"Toggle con icono de nota musical para activar desactivar scroll automatico
+Chips con icono de instruments"
+WebView con la cancion	"ultimateguitar La Cuerda"	scroll regulable on of
+
+
+
+DATABASES
+database songs
+database lists
+database profile
+database locations
+database spots
+Videos SQL
+https://www.youtube.com/watch?v=RGzblJuat1M&list=PLSrm9z4zp4mGK0g_0_jxYGgg3os9tqRUQ&index=3
+https://www.youtube.com/watch?v=lQIoxBq10xA
+
+
+VIEWS
+main menu
+songlists
+songlist
+add song
+song
+random son
+login
+sign up
+add list
+profile
+locations
+connect
+
+
+
+REORGANIZE
+
+
+
+
+
+
+

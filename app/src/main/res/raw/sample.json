@@ -1,0 +1,22 @@
+{
+  "Pop Rock": [
+    {
+      "name": "Bitter Sweet Symphony",
+      "artist": "The Verve"
+    },
+    {
+      "name": "Magnolia",
+      "artist": "JJ Cale"
+    }
+  ],
+  "Piano": [
+    {
+      "name": "Let it be",
+      "artist": "Beatles"
+    },
+    {
+      "name": "You're nobody till somebody loves you",
+      "artist": "Beatles"
+    }
+  ]
+}

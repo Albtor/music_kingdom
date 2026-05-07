@@ -1,0 +1,522 @@
+{
+  "Jams": [
+    { "name": "Ain't no sunshine", "artist": "Bill Withers" },
+    { "name": "Hoochie Choochie MAn", "artist": "Muddy Waters" }
+  ],
+  "Pop Rock": [
+    { "name": "Bitter Sweet Symphony", "artist": "The Verve" },
+    { "name": "Magnolia", "artist": "JJ Cale" },
+    { "name": "Valerie", "artist": "The Zutons" },
+    { "name": "I feel fine", "artist": "The Beatles" },
+    { "name": "Waiting in Vain", "artist": "Bob Marley" },
+    { "name": "America", "artist": "Simon and Garfunkel" },
+    { "name": "Sound of Silence", "artist": "Simon and Garfunkel" },
+    { "name": "Little Wing", "artist": "Jimi Hendrix" },
+    { "name": "Breathe", "artist": "Pink Floyd" },
+    { "name": "Time", "artist": "Pink Floyd" },
+    { "name": "Shine on your crazy diamond", "artist": "Pink Floyd" },
+    { "name": "Wild World", "artist": "Cat Stevens" },
+    { "name": "Hear My Train A Comin", "artist": "Jimi Hendrix" },
+    { "name": "Hotel California", "artist": "The Eagles" },
+    { "name": "Samba pa ti", "artist": "Santana" },
+    { "name": "Levitating", "artist": "Dua Lipa" },
+    { "name": "Wicked Game", "artist": "Chris Isaak" },
+    { "name": "Johnny Be Good", "artist": "Chuck Berry" },
+    { "name": "Free Fallin", "artist": "?" },
+    { "name": "Walk on the wild side", "artist": "Lou Reed" },
+    { "name": "Voodoo Child", "artist": "Jimi Hendrix" },
+    { "name": "Ain't no sunshine", "artist": "Bill Withers" },
+    { "name": "People are strange", "artist": "The Doors" },
+    { "name": "Riders on the Storm", "artist": "The Doors" },
+    { "name": "Oh me", "artist": "Nirvana" },
+    { "name": "Wish you were here", "artist": "Pink Floyd" },
+    { "name": "Electric Love", "artist": "" },
+    { "name": "Time to Pretend", "artist": "" },
+    { "name": "Get Back", "artist": "The Beatles" },
+    { "name": "Take me out", "artist": "Franz Ferdinand" },
+    { "name": "Lonely Boy", "artist": "Black Keys" },
+    { "name": "Heroes", "artist": "David Bowie" },
+    { "name": "I've got a feeling", "artist": "The Beatles" },
+    { "name": "In the morning", "artist": "Razorlight" },
+    { "name": "Don't stop me now", "artist": "Queen" },
+    { "name": "Bellyache", "artist": "¿" },
+    { "name": "Love is in the air", "artist": "John paul jones" }
+  ],
+  "Gringo Stars": [
+    {
+      "name": "Sweet Home Chicago",
+      "artist": "The Blues Brothers"
+    },
+    {
+      "name": "Don't let me down",
+      "artist": "The Beatles"
+    },
+    {
+      "name": "Cocaine",
+      "artist": "JJ Cale"
+    },
+    {
+      "name": "Have You Ever Seen The Rain",
+      "artist": "Credence Clearwater Revival"
+    },
+    {
+      "name": "The Weight",
+      "artist": "The Band"
+    },
+    {
+      "name": "Give me one reason",
+      "artist": "Tracy Chapman"
+    },
+    {
+      "name": "Tennesse Whiskey",
+      "artist": "Chris Stapleton"
+    },
+    {
+      "name": "I'm a Believer",
+      "artist": "Sonny & Cher"
+    },
+    {
+      "name": "Satisfaction",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "name": "Born to Be Wild",
+      "artist": "Steppenwolf"
+    },
+    {
+      "name": "Heroes",
+      "artist": "David Bowie"
+    },
+    {
+      "name": "Riders on The Storm",
+      "artist": "The Doors"
+    },
+    {
+      "name": "For What it's worth",
+      "artist": "Buffalo Springfield"
+    },
+    {
+      "name": "Get Back",
+      "artist": "The Beatles"
+    },
+    {
+      "name": "Bitter Sweet Symphonie",
+      "artist": "The Verve"
+    },
+    {
+      "name": "Creep",
+      "artist": "Radiohead"
+    },
+    {
+      "name": "I shot the Sheriff",
+      "artist": "Bob Marley"
+    },
+    {
+      "name": "I saw her standing there",
+      "artist": "The Beatles"
+    },
+    {
+      "name": "Come Together",
+      "artist": "The Beatles"
+    },{
+      "name": "Tu me l'avais dit",
+      "artist": "Rapha Broken Strings"
+    }
+  ],
+  "Piano": [
+    { "name": "Bohemian Rhapsody", "artist": "Queen" },
+    { "name": "Let it be", "artist": "Beatles" },
+    { "name": "Imagine", "artist": "John Lennon" },
+    { "name": "You're nobody till somebody loves you", "artist": "Beatles" },
+    { "name": "The Way you look tonight", "artist": "Tony Benett" },
+    { "name": "All you need is love", "artist": "Beatles" },
+    { "name": "The Simpsons", "artist": "Danny Elfman" },
+    { "name": "Blues Basic", "artist": "jam" },
+    { "name": "Clair de lune", "artist": "Debussy" },
+    { "name": "Gymnopedie 1", "artist": "Satie" },
+    { "name": "Under My Skin", "artist": "Sinatra" },
+    { "name": "Swan Lake", "artist": "Thaikovsky" },
+    { "name": "New York New York", "artist": "Frank Sinatra" },
+    { "name": "Misty", "artist": "Errol Garner" }
+  ],
+  "Blues Jams": [
+    { "name": "John Lennon", "artist": "It's so hard" },
+    { "name": "Jimi Hendrix", "artist": "Red House" },
+    { "name": "Nat King Cole", "artist": "Route 66" },
+    { "name": "Jimi Hendrix", "artist": "Hear my train A coming" },
+    { "name": "Chuck Berry", "artist": "Johnny B Goode" },
+    { "name": "Eric Clapton", "artist": "Nobody Loves You When You're down and Out" },
+    { "name": "Santana", "artist": "Black Magic Woman" },
+    { "name": "The Beatles", "artist": "Leave my kitten Alone" },
+    { "name": "Roy Orbison", "artist": "Candy Man" },
+    { "name": "Ray Charles", "artist": "I got a woman" },
+    { "name": "Allman Brothers", "artist": "Call it Stormy Monday" },
+    { "name": "The Beatles", "artist": "One After 909" },
+    { "name": "The Beatles", "artist": "Get Back" },
+    { "name": "The Beatles", "artist": "I've got a feeling" },
+    { "name": "Etta James", "artist": "I just wanna make love to you" },
+    { "name": "Elvis Presley", "artist": "It's alright Mama" },
+    { "name": "Elvis Presley", "artist": "Heartbreak hotel" },
+    { "name": "Elvis Presley", "artist": "Trouble" },
+    { "name": "Wynton Marsalis", "artist": "It's Alright" },
+    { "name": "Gary Moore", "artist": "Still got the blues" },
+    { "name": "Muddy Waters", "artist": "Got my Mojo Working" },
+    { "name": "Eric Clapton", "artist": "Have you ever loved a woman?" },
+    { "name": "BB King", "artist": "The thrill is gone" },
+    { "name": "BB King", "artist": "Sweet Little Angel" },
+    { "name": "Muddy Waters", "artist": "Hoochie Coochie Man" },
+    { "name": "Jimi Hendrix", "artist": "Voodoo Child" },
+    { "name": "Blues Brothers", "artist": "Sweet Home Chicago" },
+    { "name": "Eric Clapton", "artist": "Before You Acuse me" },
+    { "name": "Eric Clapton", "artist": "Walking Blues" },
+    { "name": "Eric Clapton", "artist": "Key to the Highway" },
+    { "name": "Gary B Coleman", "artist": "The Sky Is Crying" },
+    { "name": "Little Richard", "artist": "Tutti Frutti" },
+    { "name": "Wilson Pickett", "artist": "Mustang Sally" },
+    { "name": "George Thorogood", "artist": "Bad to the Bone" },
+    { "name": "Albert King", "artist": "Born under a Bad Sign" },
+    { "name": "Leadbelly", "artist": "Midnight Special" },
+    { "name": "Stevie Ray Vaughan", "artist": "Texas flood" },
+    { "name": "Stevie Ray Vaughan", "artist": "Pride and Joy" },
+    { "name": "The Doors", "artist": "Roadhouse Blues" },
+    { "name": "The Doors", "artist": "LA Woman" },
+    { "name": "John Lee Hooker", "artist": "Boom Boom" },
+    { "name": "Howlin' Wolf", "artist": "Killing Floor" },
+    { "name": "Muddy Watters", "artist": "Mannish Boy" },
+    { "name": "Elvis Presley", "artist": "Blue Suede Shoes" },
+    { "name": "Elvis Presley", "artist": "Hound Dog" },
+    { "name": "Santana", "artist": "Evil Ways" },
+    { "name": "Ray Charles", "artist": "No One" },
+    { "name": "The Beatles", "artist": "Yer Blues" },
+    { "name": "The Beatles", "artist": "Kansas City" },
+    { "name": "The Beatles", "artist": "Long Tail Sally" },
+    { "name": "The Beatles", "artist": "Money" }
+  ],
+
+  "Jazz": [
+    {
+      "name": "Girl From Ipanema",
+      "artist": "Jazz"
+    },
+    {
+      "name": "Sweet Surrender",
+      "artist": "Jazz"
+    },
+    {
+      "name": "Under My Skin",
+      "artist": "Jazz"
+    },
+    {
+      "name": "They Can't take that away from me",
+      "artist": "Jazz"
+    },
+    {
+      "name": "Corcovado",
+      "artist": "Jazz"
+    },
+    {
+      "name": "New York New York",
+      "artist": "Jazz"
+    },
+    {
+      "name": "Watermelon Man",
+      "artist": "Jazz"
+    },
+    {
+      "name": "Autumn Leaves",
+      "artist": "Jazz"
+    },
+    {
+      "name": "My Favourite Things",
+      "artist": "Jazz"
+    },
+    {
+      "name": "How Insensitive",
+      "artist": "Jazz"
+    },
+    {
+      "name": "All of Me",
+      "artist": "Jazz"
+    },
+    {
+      "name": "Cantaloupe Island",
+      "artist": "Jazz"
+    },
+    {
+      "name": "Blue in Green",
+      "artist": "Jazz"
+    },
+    {
+      "name": "Love Affair",
+      "artist": "Jazz"
+    },
+    {
+      "name": "Autumn in New York",
+      "artist": "Jazz"
+    },
+    {
+      "name": "Midnight in Paris",
+      "artist": "Jazz"
+    },
+    {
+      "name": "The Way You look Tonight",
+      "artist": "Tony Benett"
+    },
+    {
+      "name": "Fly me to the moon",
+      "artist": "Frank Sinatra"
+    },
+    {
+      "name": "Pra Machucar meu coraçao",
+      "artist": "Joao Gilberto"
+    }
+  ],
+  "Own": [
+    {
+      "name": "Something about you",
+      "artist": "Own"
+    },
+    {
+      "name": "Remember",
+      "artist": "Own"
+    },
+    {
+      "name": "Breaking Free",
+      "artist": "Own"
+    },
+    {
+      "name": "Higher",
+      "artist": "Own"
+    },
+    {
+      "name": "Life flows in the universe",
+      "artist": "Own"
+    },
+    {
+      "name": "Someday Someday",
+      "artist": "Own"
+    },
+    {
+      "name": "Last Goodbye",
+      "artist": "Own"
+    },
+    {
+      "name": "Come to me",
+      "artist": "Own"
+    },
+    {
+      "name": "Under the stars",
+      "artist": "Own"
+    },
+    {
+      "name": "Truth",
+      "artist": "Own"
+    },
+    {
+      "name": "Nobody Knows",
+      "artist": "Own"
+    },
+    {
+      "name": "Red Pill",
+      "artist": "Own"
+    },
+    {
+      "name": "Great reset",
+      "artist": "Own"
+    },
+    {
+      "name": "Xmas Kiss",
+      "artist": "Own"
+    },
+    {
+      "name": "Cause Of You",
+      "artist": "Own"
+    },
+    {"name": "In The Shadows","artist": "Own"},
+    {"name": "Love Grows Back","artist": "Own"},
+    {"name": "Skies","artist": "Own"},
+    {"name": "Losing You","artist": "Own"},
+    {"name": "Sunbeams I wander","artist": "Own"},
+    {
+      "name": "Breaking Free",
+      "artist": "Own"
+    },
+    {
+      "name": "Mil Flores",
+      "artist": "Own"
+    },
+    {
+      "name": "Estrella",
+      "artist": "Own"
+    },
+    {
+      "name": "Otoño",
+      "artist": "Own"
+    },
+    {
+      "name": "Momento",
+      "artist": "Own"
+    }
+  ],
+  "Spanish": [
+    { "name": "La Chica de Ayer", "artist": "Nacha Pop" },
+    { "name": "Soldadito marinero", "artist": "Fito y Fitipaldis" },
+    { "name": "Quien me ha robado el mes de abril", "artist": "Joaquin Sabina" },
+    { "name": "Esos Ojos Negros", "artist": "Duncan Dhu" },
+    { "name": "La Flaca", "artist": "Jarabe de Palo" },
+    { "name": "La Flaca", "artist": "Andres Calamaro" },
+    { "name": "Mil horas", "artist": "Andres Calamaro" },
+    { "name": "7 Vidas", "artist": "Antonio Flores" },
+    { "name": "La Fuerza del Destino", "artist": "Mecano" },
+    { "name": "Hace Calor", "artist": "Los Rodriguez" },
+    { "name": "Dejame", "artist": "Los Secretos" },
+    { "name": "Morena Mia", "artist": "Miguel Bose" },
+    { "name": "Amante Bandido", "artist": "Miguel Bose" },
+    { "name": "Cadillac Solitario", "artist": "Loquillo" },
+    { "name": "El ataque de las chicas cocodrilo", "artist": "Hombres G" },
+    { "name": "EL roce de tu cuerpo", "artist": "Platero y tu" },
+    { "name": "19 días y 500 noches", "artist": "Joaquin Sabina" },
+    { "name": "Me estas atrapando otra vez", "artist": "Los Rodriguez" }
+  ],
+  "Bass": [
+    { "name": "Come Together", "artist": "The Beatles" },
+    { "name": "Born to be Wild", "artist": "Steppenwolf" },
+    { "name": "Spooky", "artist": "Dusty Springfield" },
+    { "name": "It ain't over till it's over", "artist": "Lenny Kravitz" },
+    { "name": "Stir it up", "artist": "Bob Marley" },
+    { "name": "Dear Prudence", "artist": "The Beatles" },
+    { "name": "Beauty School Dropout", "artist": "Grease" },
+    { "name": "Sandy", "artist": "Grease" },
+    { "name": "Baby Blue", "artist": "Fishmans" },
+    { "name": "I need a dollar", "artist": "Aloe Blacc" },
+    { "name": "Black Magic Woman", "artist": "Fleetwood Mac" },
+    { "name": "I shot the sheriff", "artist": "Bob Marley" },
+    { "name": "If I ain't got you", "artist": "Alicia Keys" },
+    { "name": "Careless Whisper", "artist": "George Michael" },
+    { "name": "Don't let me down", "artist": "The Beatles" },
+    { "name": "Universally Speaking", "artist": "Red hot chili peppers" },
+    { "name": "New York New York", "artist": "Sinatra" },
+    { "name": "Wicked game", "artist": "Chris Isaack" },
+    { "name": "Money", "artist": "Pink Floyd" },
+    { "name": "Other side of the world", "artist": "" },
+    { "name": "Ain't no sunshine", "artist": "Bill Withers" },
+    { "name": "Lovely day", "artist": "Bill Withers" },
+    { "name": "Sittin on the dock of the bay", "artist": "Otis Redding" },
+    { "name": "The look of love", "artist": "Dusty Springfield" },
+    { "name": "Hold the line", "artist": "Toto" },
+    { "name": "The Joker", "artist": "Steve Miller Band" },
+    { "name": "Take my breath away", "artist": "Berlin" },
+    { "name": "Crimenes Perfectos", "artist": "andres Calamaro" },
+    { "name": "Flaca", "artist": "Andres Calamaro" },
+    { "name": "Pra Machucar meu Coraçao", "artist": "Joao Gilberto" },
+    { "name": "So Far awy", "artist": "Dire Straits" },
+    { "name": "Stuck in the middle with you", "artist": "Stealers Wheel" }
+  ],
+  "Melodica": [
+    { "name": "Bella Ciao", "artist": "Italian" },
+    { "name": "La Vie en Rose", "artist": "X" },
+    { "name": "O Sole Mio", "artist": "Italian" },
+    { "name": "Il Padrino", "artist": "Italian" },
+    { "name": "Autumn Leaves", "artist": "Jazz" },
+    { "name": "Strawberry fields", "artist": "The Beatles" },
+    { "name": "Amelie Theme", "artist": "Amelie" },
+    { "name": "Blues Rolling R", "artist": "Technique" }
+  ],
+  "La Guiri": [
+    { "name": "Happy Birthday", "artist": "Popular" },
+    { "name": "If I ain't got you", "artist": "Norah Jones" },
+    { "name": "Hey Jude", "artist": "The Beatles" },
+    { "name": "Blues in C", "artist": "Blues" },
+    { "name": "Bohemian Rhapsody", "artist": "Queen" },
+    { "name": "Jealous Guy", "artist": "Jonh Lennon" },
+    { "name": "Havana", "artist": "Camila Cabello" },
+    { "name": "I will survive", "artist": "Gloria Gaynor" },
+    { "name": "Hey Jude", "artist": "Beatles" },
+    { "name": "La Bamba", "artist": "Ritchie Valens" },
+    { "name": "Rolling in the Deep", "artist": "Adele" },
+    { "name": "Love", "artist": "Nat King Cole" },
+    { "name": "You can't always get what you want", "artist": "Rolling Stones" }
+  ],
+  "Christmas": [
+    { "name": "All I want from Christmas", "artist": "Mariah Carey" },
+    { "name": "White Christmas", "artist": "Dean martin" },
+    { "name": "Auld Lang Syne", "artist": "Traditional" },
+    { "name": "Silent Night", "artist": "Traditional" },
+    { "name": "Mr Sandman", "artist": "The Chordettes" },
+    { "name": "Jingle Bells", "artist": "Traditional" },
+    { "name": "Jingle Bells rock", "artist": "The Chordettes" },
+    { "name": "Home Alone theme", "artist": "Movies" },
+    { "name": "Blue Christmas", "artist": "Elvis Presley" },
+    { "name": "Last Christmas", "artist": "Wham" },
+    { "name": "Christmas Song", "artist": "Nat King Cole" },
+    { "name": "We wish you a merry Christmas", "artist": "Traditional" },
+    { "name": "Dear Santa", "artist": "Own Songs" },
+    { "name": "Driving home for Christmas", "artist": "Chris Rea" },
+    { "name": "Santa Claus Is Coming to town", "artist": "Traditional" },
+    { "name": "Let it snow", "artist": "Traditional" },
+    { "name": "Frosty the Snowman", "artist": "Traditional" },
+    { "name": "Have yourself a merry little christmas", "artist": "Traditional" },
+    { "name": "Christmas time is here", "artist": "Vince Guaraldi" },
+    { "name": "All Alone for Christmas", "artist": "?" }
+  ],
+  "Drums": [
+    {
+    "name": "Eye of the Tiger",
+    "artist": "Survivor"
+    },
+    {
+      "name": "Clocks",
+      "artist": "Coldpplay"
+    },
+    {
+      "name": "Valerie (68 Version)",
+      "artist": "Amy Winehouse"
+    },
+    {
+      "name": "With or Without you",
+      "artist": "U2"
+    },
+    {
+      "name": "Yellow",
+      "artist": "Coldplay"
+    },
+    {
+      "name": "Come Together",
+      "artist": "The Beatles"
+    }
+  ],
+  "Others": [
+    {
+      "name": "Loner",
+      "artist": "Bryant Heart"
+    },
+    {
+      "name": "Time",
+      "artist": "Bryant Heart"
+    },
+    {
+      "name": "Sweet Surrender",
+      "artist": "Bryant Heart"
+    },
+    {
+      "name": "Tell me what I say",
+      "artist": "Bryant Heart"
+    },
+    {
+      "name": "Something about you",
+      "artist": "Bryant Heart & Me"
+    },
+    {
+      "name": "Remember",
+      "artist": "Bryant Heart & Me"
+    },
+    {
+      "name": "Breaking Free",
+      "artist": "Bryant Heart & Me"
+    },
+    {
+      "name": "Johanna",
+      "artist": "Edgar Elstak & Me"
+    }
+  ]
+}

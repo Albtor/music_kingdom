@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Repertoire</string>
+    <string name="app_name2">Music Kingdom</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="addsongs">Add Songs</string>
+    <string name="songs">Songs</string>
+    <string name="guitar_battle">Guitar Battle!</string>
+    <string name="deleteallsongs">Delete All Songs</string>
+    <string name="songlists">Songlists</string>
+    <string name="songlist">Songlist</string>
+    <string name="all">All</string>
+    <string name="locations">Locations</string>
+    <string name="list">List</string>
+    <string name="random">Random Song</string>
+    <string name="repertoire">Repertoire</string>
+    <string name="btn_list_jazz">Jazz</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_singup">Sign Up</string>
+    <string name="btn_list_all">All</string>
+    <string name="btn_list_piano">Piano</string>
+    <string name="btn_list_xmas">Xmas</string>
+    <string name="btn_list_español">Español</string>
+    <string name="btn_list_poprock">Pop Rock</string>
+    <string name="btn_list_melodica">Melodica</string>
+    <string name="btn_list_bass">Bass</string>
+    <string name="btn_imagebtn">Bass Button</string>
+    <string name="img_notes">img_notes</string>
+    <string name="song_name">Song Name</string>
+    <string name="artist_band">Artist or Band</string>
+    <string name="lists">Lists</string>
+    <string name="menu_title">Settings</string>
+    <string name="menu_account">Account</string>
+    <string name="menu_about">About</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_donate">Donate</string>
+    <string name="bar_title_terms">Terminos y Condicioens</string>
+    <string name="terms">Términos y Condiciones</string>
+    <string name="terms1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent rhoncus convallis metus at pretium. Vivamus at lacinia leo. Praesent velit elit, suscipit sit amet pulvinar id, imperdiet ac massa. Quisque molestie lectus rhoncus urna tempor, ut lacinia mi tempor. Praesent volutpat, ligula eget lobortis cursus, mauris libero consequat ligula, nec scelerisque erat ipsum tempor justo. Aliquam ornare faucibus augue vel faucibus. Ut sollicitudin commodo tortor eu faucibus. Vestibulum lacinia ligula sed tortor auctor, vitae sollicitudin lorem dapibus. Phasellus sed tincidunt odio.</string>
+    <string name="terms2">Praesent arcu nisi, auctor quis tempor id, vehicula non nulla. Sed a fermentum tellus, quis pharetra lorem. Fusce vehicula libero in ultricies varius. Suspendisse vel velit tortor. Aliquam non nisi eget lectus tempor consectetur sed in magna. Nullam tincidunt, nibh ut sodales suscipit, ante est luctus purus, sed pellentesque ipsum massa et quam. Proin sed sapien ultrices ex aliquet elementum sed et erat. Sed tincidunt felis sapien, a suscipit massa cursus et. Phasellus auctor tellus ac neque maximus accumsan. Morbi sit amet odio nec sapien pharetra elementum maximus id odio. Integer laoreet, neque id efficitur auctor, magna massa consequat justo, quis vehicula ipsum massa at sem. Morbi in ornare sapien, in luctus mauris. </string>
+    <string name="terms3">Sed id libero auctor, lacinia lectus a, consequat nisl. Nam quis suscipit purus. Fusce at congue quam. Etiam congue imperdiet bibendum. Etiam at porttitor ipsum. Donec consectetur sapien in neque tempus tempus. Sed vulputate rutrum ultrices. Praesent in est leo. Suspendisse euismod purus id urna tempus pellentesque. Praesent condimentum nisl sit amet purus pulvinar sagittis. Cras purus felis, hendrerit et ornare ut, molestie id orci. Integer dictum consequat leo, id pretium urna tempus et. Donec nibh ante, laoreet id lorem vitae, vestibulum sollicitudin lorem. </string>
+
+    <string name="lorem_ipsum">Lorem ipsum dolor sit amet</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="splash_message">"It's Rock &amp; Roll Time..."</string>
+
+</resources>
